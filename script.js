@@ -124,8 +124,8 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     {
       intent: 'certifications',
-      keywords: ['certification', 'certifications', 'certified', 'credentials', 'exam', 'oce', 'ocp', 'oca'],
-      answer: 'Mohammad holds 11 professional certifications: Oracle Exadata OCE, Oracle Database AI@AWS, Oracle OCP, Oracle 12c Specialist, Oracle Linux Administrator OCA, AWS Solutions Architect Associate, PostgreSQL Essentials v16, Azure Data Fundamentals, Databricks Generative AI, Databricks Spark Developer, and Confluent Data Streaming Engineer.'
+      keywords: ['certification', 'certifications', 'certified', 'credentials', 'exam', 'oce', 'ocp', 'oca', 'multicloud'],
+      answer: 'Mohammad holds 12 professional certifications: Oracle Exadata OCE, Oracle Database AI@AWS, Oracle Multicloud Foundations Associate, Oracle OCP, Oracle 12c Specialist, Oracle Linux Administrator OCA, AWS Solutions Architect Associate, PostgreSQL Essentials v16, Azure Data Fundamentals, Databricks Generative AI, Databricks Spark Developer, and Confluent Data Streaming Engineer.'
     },
     {
       intent: 'projects',
